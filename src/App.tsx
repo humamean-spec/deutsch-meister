@@ -2900,7 +2900,7 @@ const SchulsachenBrawlGame = ({ onBack, speak, soundEnabled, onToggleSound }) =>
           className="px-3 py-2 rounded-xl bg-white/90 hover:bg-white shadow-md border-2 border-slate-300 flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-slate-700 transition active:scale-95"
         >
           <Home className="w-4 h-4" />
-          <span className="hidden sm:inline">DeutschMeister</span>
+          <span className="hidden sm:inline">DeutschArena</span>
         </button>
       </div>
 
@@ -3317,7 +3317,7 @@ const SchulsachenBrawlGame = ({ onBack, speak, soundEnabled, onToggleSound }) =>
                 Mulai Ulang (Neustart)
               </button>
               <button onClick={onBack} className="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-sm">
-                Kembali ke DeutschMeister
+                Kembali ke DeutschArena
               </button>
             </div>
           </div>
@@ -3356,7 +3356,7 @@ const SchulsachenBrawlGame = ({ onBack, speak, soundEnabled, onToggleSound }) =>
                 Ganti Karakter / Arena
               </button>
               <button onClick={onBack} className="w-full py-2.5 rounded-xl text-slate-500 hover:bg-slate-100 font-extrabold text-sm">
-                Kembali ke DeutschMeister
+                Kembali ke DeutschArena
               </button>
             </div>
           </div>
